@@ -1,0 +1,16 @@
+{
+  "project": "{{SLUG}}",
+  "constitution_version": "{{CVERSION}}",
+  "lock": null,
+  "active_task": null,
+  "current_stage": "requirements",
+  "git_branch": "main",
+  "last_commit": null,
+  "coder_model": null,
+  "reviewer_model": null,
+  "retry_count": 0,
+  "completed_items": ["Khởi tạo dự án bằng tao-du-an.sh ({{DATE}})"],
+  "pending_items": ["Viết docs/01-PRD.md", "Viết docs/02-ARCHITECTURE.md", "Review kiến trúc", "Chia task docs/03-TASKS.md"],
+  "next_exact_action": "BA & Architect: đọc mô tả ý tưởng của chủ sở hữu, viết docs/01-PRD.md, ghi câu hỏi vào docs/OPEN_QUESTIONS.md.",
+  "resume_command": "Đọc AGENTS.md, .agent/STATE.json và docs/03-TASKS.md của dự án {{SLUG}}. Giao tiếp 100% bằng tiếng Việt. Tiếp tục đúng từ next_exact_action, báo cáo ngắn gọn trạng thái rồi thực hiện ngay."
+}
